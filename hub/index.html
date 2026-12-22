@@ -4,13 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Sylvania Games — Game Kung2 sekeluarga</title>
-<meta name="description" content="Kumpulan game Sylvania: Mahjong Kung2, Capsa Kung2, Doudizhu Kung2, Capsa Banting Kung2, DOM Racer, dan game baru berikutnya. Gratis, langsung main di browser HP atau komputer." />
+<meta name="description" content="Kumpulan game Sylvania: Mahjong Kung2, Capsa Kung2, Doudizhu Kung2, Capsa Banting Kung2, Ludo Kung2, DOM Racer, dan game baru berikutnya. Gratis, langsung main di browser HP atau komputer." />
 <meta name="theme-color" content="#120d24" />
 <link rel="canonical" href="https://sylvaniaharco.com/games/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Sylvania Games" />
 <meta property="og:title" content="Sylvania Games — Game Kung2 sekeluarga" />
-<meta property="og:description" content="Mahjong Kung2, Capsa Kung2, Doudizhu Kung2, Capsa Banting Kung2, DOM Racer. Gratis, langsung main di browser." />
+<meta property="og:description" content="Mahjong Kung2, Capsa Kung2, Doudizhu Kung2, Capsa Banting Kung2, Ludo Kung2, DOM Racer. Gratis, langsung main di browser." />
 <meta property="og:url" content="https://sylvaniaharco.com/games/" />
 <meta property="og:image" content="https://sylvaniaharco.com/games/mahjonghk/icons/icon-512.png" />
 <link rel="icon" href="/games/mahjonghk/icons/favicon-32.png" sizes="32x32" />
@@ -183,7 +183,7 @@
           Gratis · tanpa install · langsung main
         </span>
         <h1>Game seru buat <span class="hl">main bareng keluarga</span></h1>
-        <p class="lead">Mahjong, capsa, capsa banting, doudizhu, sampai balap kart. Main sendiri lawan AI, ajak teman lewat link meja, atau adu koin di Ranked. Jalan di HP, tablet, dan komputer.</p>
+        <p class="lead">Mahjong, capsa, capsa banting, doudizhu, ludo, sampai balap kart. Main sendiri lawan AI, ajak teman lewat link meja, atau adu koin di Ranked. Jalan di HP, tablet, dan komputer.</p>
         <div class="cta">
           <a class="btn primary" href="#daftar">Pilih game
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
@@ -258,6 +258,13 @@ const GAMES = [
     desc: 'Capsa Banting 4 pemain, 13 kartu: pemegang 3♦ jalan duluan, habiskan kartu paling cepat. Sisa banyak kena pengali, tiap kartu 2 denda +4.',
     tags: ['Lawan 3 bot', 'Meja teman', { t: 'Ranked 5/10/20', coin: 1 }],
     c1: '#0c1e48', c2: '#2f62b0', c3: '#ffd45a', c4: '#0a1a40', deco: ['2', '3', 'A', 'K', '♠'],
+  },
+  {
+    name: 'Ludo Kung2', url: '/games/ludo/', icon: '/games/ludo/icons/icon-512.png', status: 'new',
+    probe: '/games/ludo/version.json',
+    desc: 'Ludo 2–4 pemain: dapat 6 buat keluar kandang, makan pion lawan, bawa semua pion ke rumah duluan. Ada mode Cepat 2 pion.',
+    tags: ['Lawan bot', 'Meja teman', '2–4 pemain'],
+    c1: '#2b1550', c2: '#8a4be0', c3: '#ffd45a', c4: '#2a1240', deco: ['6', '⚂', '★', '1', '⚄'],
   },
   {
     name: 'DOM Racer', url: '/games/domracer/', icon: '/games/domracer/icons/icon-192.png', status: 'live',
